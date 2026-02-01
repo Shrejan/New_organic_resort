@@ -7,21 +7,21 @@ export default function HeroSlider() {
       id: 1,
       title: 'Welcome to Organic Resort',
       subtitle: 'Experience Nature\'s Luxury',
-      image: './public/h1.jpg',
+      image: '/h1.jpg',
       textColor: '#fff'
     },
     {
       id: 2,
       title: 'Sustainable Living',
       subtitle: 'Eco-Friendly Elegance',
-      image: './public/h2.jpg',
+      image: '/h2.jpg',
       textColor: '#fff'
     },
     {
       id: 3,
       title: 'Discover Paradise',
       subtitle: 'Unwind in Nature\'s Embrace',
-      image: './public/h3.jpg',
+      image: '/h3.jpg',
       textColor: '#fff'
     }
   ];

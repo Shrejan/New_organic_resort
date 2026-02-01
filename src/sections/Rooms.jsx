@@ -6,22 +6,22 @@ export default function Rooms() {
       id: 1,
       name: 'Deluxe Green Room',
       description: 'Spacious room with stunning garden views and modern amenities.',
-      price: '$150/night',
-      image: './public/r1.jpg',
+      price: '₹2000/night',
+      image: '/r1.jpg',
     },
     {
       id: 2,
       name: 'Premium Nature Suite',
       description: 'Luxurious suite featuring a private balcony overlooking the forest.',
-      price: '$250/night',
-      image: './public/r2.jpg',
+      price: '₹1500/night',
+      image: '/r2.jpg',
     },
     {
       id: 3,
       name: 'Eco Luxury Villa',
       description: 'Exclusive villa with hot tub and direct access to nature trails.',
-      price: '$400/night',
-      image: './public/r3.jpg',
+      price: '₹1000/night',
+      image: '/r3.jpg',
     }
   ];
 

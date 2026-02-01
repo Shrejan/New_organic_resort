@@ -5,6 +5,7 @@ import Home from './pages/Home';
 import About from './pages/About';
 import Contact from './pages/Contact';
 import './App.css';
+import { Analytics } from '@vercel/analytics/react';
 
 function App() {
   return (

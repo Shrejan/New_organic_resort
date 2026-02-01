@@ -1,9 +1,11 @@
 import './About.css';
+import { Analytics } from '@vercel/analytics/react';
 
 export default function About() {
   return (
     <div className="about-page">
-      <section className="about-hero">
+      <section className="about-hero"> 
+        <Analytics />
         <div className="about-container">
           <h1>About Organic Resort</h1>
           <p>Discover Our Commitment to Sustainability and Excellence</p>
